@@ -1,4 +1,4 @@
-Welcome to the louisswarren.github.io wiki!
+
 [ccc2018-drinker-paradox-abstract-louis-warren.pdf](https://github.com/user-attachments/files/20813636/ccc2018-drinker-paradox-abstract-louis-warren.pdf)
 
 [ccc2018-drinker-paradox-slides-louis-warren.pdf](https://github.com/user-attachments/files/20813638/ccc2018-drinker-paradox-slides-louis-warren.pdf)
