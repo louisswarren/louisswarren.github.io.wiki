@@ -9,8 +9,6 @@
 
 [drinker-paradox-louis-warren.pdf](https://github.com/user-attachments/files/20813641/drinker-paradox-louis-warren.pdf)
 
-[drinker-paradox-louis-warren-original.pdf](https://github.com/user-attachments/files/20813642/drinker-paradox-louis-warren-original.pdf)
-
 [frege-slides-louis-warren.pdf](https://github.com/user-attachments/files/20813643/frege-slides-louis-warren.pdf)
 
 [gitgood-louiswarren.pdf](https://github.com/user-attachments/files/20813644/gitgood-louiswarren.pdf)
